@@ -1,5 +1,6 @@
 ---
 title: me-sim
+description: A desktop tool that renders physics simulations into short videos and posts them
 ---
 
 # me-sim
@@ -16,5 +17,5 @@ The videos are published as YouTube Shorts, for example [this one](https://www.y
 The tool uses YouTube API Services. See the [YouTube Terms of Service](https://www.youtube.com/t/terms) and the
 [Google Privacy Policy](https://policies.google.com/privacy).
 
-- [Terms of service](terms.html)
-- [Privacy policy](privacy.html)
+- [Terms of Service](terms-of-service)
+- [Privacy Policy](privacy-policy)

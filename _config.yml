@@ -1,6 +1,7 @@
 title: me-sim
-description: A desktop tool that renders physics simulations into short videos and posts them
 theme: jekyll-theme-minimal
+plugins:
+  - jekyll-redirect-from
 exclude:
   - Gemfile
   - Gemfile.lock
