@@ -1,8 +1,10 @@
 ---
-title: Privacy policy
+title: Privacy Policy
+redirect_from:
+  - /privacy.html
 ---
 
-# Privacy policy
+# me-sim Privacy Policy
 
 Last updated: 22 November 2026
 

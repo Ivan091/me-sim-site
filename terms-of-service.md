@@ -1,8 +1,10 @@
 ---
-title: Terms of service
+title: Terms of Service
+redirect_from:
+  - /terms.html
 ---
 
-# Terms of service
+# me-sim Terms of Service
 
 Last updated: 17 November 2026
 
